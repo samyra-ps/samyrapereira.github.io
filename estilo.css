@@ -1,0 +1,104 @@
+body{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+header{
+    background-color: rgb(34, 20, 3);
+    color: white;
+    padding: 50px 0;
+}
+
+header h1{
+    margin: 0;
+    font-size: 40px;
+}
+
+header p{
+    font-size: 12px;
+    color: #ccc;
+}
+
+nav ul{
+    list-style-type: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+nav li{
+    display: inline-block;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;
+}
+
+nav a.blocos{
+    background-color: rgb(175, 55, 79);
+}
+    
+nav a:hover{
+    background-color: rgb(175, 55, 79);
+}
+
+.banner{
+    background-color: rgb(203, 96, 59);
+    color: white;
+    padding: 80px 20px;
+}
+
+.banner h2{
+    margin-bottom: 10px;
+}
+
+.servicos{
+    width: 80%;
+    margin: auto;
+    padding: 60px 0;
+}
+
+.box{
+    display: inline-block;
+    width: 30%;
+    padding: 20px;
+
+}
+
+.btn{
+   display: inline-block;
+   background-color: rgb(175, 55, 79);
+   color: white;
+   padding: 10px 20px;
+   text-decoration: none;
+   margin-top: 15px;
+}
+
+.btn:hover{
+    background-color: pink;
+}
+
+.info{
+    background-color: #eee;
+    padding: 60px 0;
+
+}
+
+.itens{
+    width: 80%;
+    margin: auto;
+}
+
+.item{
+    display: inline-block;
+    width: 22%;
+    margin: 10px;
+}
+
+footer{
+    background-color: rgb(34, 20, 3);
+    color: rgb(93, 50, 16);
+    padding: 100px;
+}
